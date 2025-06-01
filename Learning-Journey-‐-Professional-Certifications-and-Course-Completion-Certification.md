@@ -1,5 +1,12 @@
 # Ashok Srinivasan Kalyani
-Roles: Release Manager, Scrum Master, Build and Release Coordinator, Implementation Engineer, Package Engineer, Software Configuration Manager, Build and Release Engineer
+Here are the various roles I have undertaken throughout my career: 
+* Release Manager (Current)  
+* Scrum Master (Current)
+* Build and Release Coordinator
+* Implementation Engineer
+* Package Engineer
+* Software Configuration Manager  
+* Build and Release Engineer
 
 Hello,
 
